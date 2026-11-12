@@ -67,9 +67,10 @@ internet access to download the pinned public dataset/model into ignored
 python -m unittest discover -s tests -v
 ```
 
-The 14 tests cover balanced/reproducible selections, shared positional
+The tests cover balanced/reproducible selections, shared positional
 permutations, prompts, strict parsing, completion boundaries, known sensitivity
-values, artifact writing with mocked predictions, and paired-plan checks.
+values, artifact writing with mocked predictions, paired-plan checks, and
+interruption/resume safety.
 
 Inspect the dataset separately:
 
@@ -184,3 +185,17 @@ Exact original prompts, parsing, seeds/indices, checkpoint versions, truncation,
 numerical settings, sorting details, and `ddof` are unconfirmed. Section 4
 ordering selection with a development set is outside this implementation.
 The project therefore remains an explicitly documented adaptation.
+
+## Resume interrupted runs
+
+New-format runs support `--resume`: repeat the original experiment command and
+output directory with that flag. Completed predictions are validated and reused,
+not regenerated. The runner rejects changed configurations, plans, pipeline code,
+environments, runtime metadata, duplicate records, and inconsistent outputs.
+Predictions are fsynced individually, aggregates are written atomically, and
+single-writer locks protect the output directory (macOS/Linux).
+
+See [safe resume support](report/resume_support.md) for the exact start/resume
+commands for 10×10×200, recovery rules, and testing details. Historical completed
+results are not migrated or modified. No larger experiment has been started by
+adding this feature.

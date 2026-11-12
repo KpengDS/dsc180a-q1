@@ -92,7 +92,7 @@ class DesignTests(unittest.TestCase):
         def fake_predict(demos, article, max_chars):
             calls.append((demos, article))
             return dict(predicted_label=None, predicted_name=None, raw_output="bad",
-                        parse_error="invalid", rendered_prompt=build_prompt(demos, article, max_chars))
+                        parse_error="invalid", seconds=0.0, input_tokens=1, rendered_prompt=build_prompt(demos, article, max_chars))
 
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory)
