@@ -1,0 +1,245 @@
+{
+  "config": {
+    "num_sets": 10,
+    "num_permutations": 10,
+    "num_test": 500,
+    "per_class": 2,
+    "seed": 180,
+    "selection": "balanced",
+    "ordering": "random",
+    "test_sampling": "near_balanced",
+    "max_chars": 1000,
+    "std_ddof": 0,
+    "device": "mps",
+    "model_id": "Qwen/Qwen2.5-1.5B",
+    "prompt_mode": "completion",
+    "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "dataset_revision": "eb185aade064a813bc0b7f42de02595523103ca4"
+  },
+  "metrics": {
+    "mean_accuracy": 0.7424,
+    "order_sensitivity": 0.02222930178216865,
+    "selection_sensitivity": 0.022612171010839108,
+    "selection_over_order": 1.0172236281833007
+  },
+  "accuracy_matrix": [
+    [
+      0.786,
+      0.776,
+      0.77,
+      0.74,
+      0.74,
+      0.78,
+      0.778,
+      0.748,
+      0.75,
+      0.75
+    ],
+    [
+      0.756,
+      0.756,
+      0.734,
+      0.728,
+      0.704,
+      0.754,
+      0.766,
+      0.712,
+      0.712,
+      0.736
+    ],
+    [
+      0.762,
+      0.774,
+      0.732,
+      0.726,
+      0.724,
+      0.752,
+      0.796,
+      0.756,
+      0.746,
+      0.678
+    ],
+    [
+      0.776,
+      0.75,
+      0.77,
+      0.716,
+      0.73,
+      0.76,
+      0.752,
+      0.72,
+      0.756,
+      0.738
+    ],
+    [
+      0.81,
+      0.778,
+      0.77,
+      0.744,
+      0.746,
+      0.746,
+      0.754,
+      0.726,
+      0.75,
+      0.77
+    ],
+    [
+      0.738,
+      0.76,
+      0.73,
+      0.698,
+      0.686,
+      0.742,
+      0.758,
+      0.726,
+      0.718,
+      0.67
+    ],
+    [
+      0.708,
+      0.7,
+      0.732,
+      0.676,
+      0.688,
+      0.724,
+      0.72,
+      0.67,
+      0.69,
+      0.71
+    ],
+    [
+      0.754,
+      0.754,
+      0.738,
+      0.728,
+      0.696,
+      0.746,
+      0.774,
+      0.74,
+      0.744,
+      0.706
+    ],
+    [
+      0.778,
+      0.766,
+      0.728,
+      0.748,
+      0.714,
+      0.774,
+      0.79,
+      0.744,
+      0.762,
+      0.732
+    ],
+    [
+      0.766,
+      0.782,
+      0.766,
+      0.754,
+      0.75,
+      0.76,
+      0.788,
+      0.758,
+      0.76,
+      0.712
+    ]
+  ],
+  "correct": 37120,
+  "num_predictions": 50000,
+  "unique_test_articles": 500,
+  "test_label_counts": {
+    "World": 125,
+    "Sports": 125,
+    "Business": 125,
+    "Sci/Tech": 125
+  },
+  "parse_failures": 500,
+  "failure_output_counts": {
+    "Science/Tech": 274,
+    "Fashion": 92,
+    "Entertainment": 30,
+    "Security/Tech": 14,
+    "Sc/Tech": 38,
+    "Health": 10,
+    "Music": 31,
+    "Politics": 7,
+    "Space": 1,
+    "Tech": 3
+  },
+  "inference_seconds": 50677.2249073158,
+  "wall_seconds": 176027.405615,
+  "resume_attempts": 5,
+  "verification_passed": true,
+  "verified_configurations": 100,
+  "paper": {
+    "source": "https://arxiv.org/pdf/2511.09700",
+    "table": "Appendix Table 4: Qwen2.5 1.5B / ag_news",
+    "order_sensitivity": 0.00911,
+    "selection_sensitivity": 0.00729,
+    "selection_over_order": 0.8002195389681668
+  },
+  "history": [
+    {
+      "label": "Base pilot",
+      "design": [
+        2,
+        3,
+        10
+      ],
+      "mean_accuracy": 0.7333333333333333,
+      "order_sensitivity": 0.04714045207910321,
+      "selection_sensitivity": 0.0,
+      "selection_over_order": 0.0,
+      "parse_failures": 0,
+      "num_predictions": 60
+    },
+    {
+      "label": "Base intermediate",
+      "design": [
+        5,
+        5,
+        100
+      ],
+      "mean_accuracy": 0.7136,
+      "order_sensitivity": 0.022818178034626303,
+      "selection_sensitivity": 0.015092409446076083,
+      "selection_over_order": 0.6614204439624206,
+      "parse_failures": 28,
+      "num_predictions": 2500
+    },
+    {
+      "label": "Base 200",
+      "design": [
+        5,
+        5,
+        200
+      ],
+      "mean_accuracy": 0.7192,
+      "order_sensitivity": 0.021686665856687146,
+      "selection_sensitivity": 0.016117707872201587,
+      "selection_over_order": 0.743208198932601,
+      "parse_failures": 9,
+      "num_predictions": 5000
+    },
+    {
+      "label": "Base final",
+      "design": [
+        10,
+        10,
+        500
+      ],
+      "mean_accuracy": 0.7424,
+      "order_sensitivity": 0.02222930178216865,
+      "selection_sensitivity": 0.022612171010839108,
+      "selection_over_order": 1.0172236281833007,
+      "parse_failures": 500,
+      "num_predictions": 50000
+    }
+  ],
+  "source_sha256": {
+    "results/base_10x10_500/summary.json": "e84781ed4dd32a27b5f5124284bfdf1b17991ad355d9d9465dd6a9bf7abe754e",
+    "results/base_10x10_500/manifest.json": "c0d13a9724b38cf78e7f23842fe90014cad25b5a7f3bd3ff54b4252fb025b7ab",
+    "results/base_10x10_500/plan.json": "58f64d3782a8b6fba123a22c68578465c617ce6fccb730e9edf55f102b5f7977",
+    "results/base_10x10_500/verification.json": "f9fc536087ba6907f5c1c7c9205564652e263f9ebc6d1742598083025ccb246e"
+  }
+}
