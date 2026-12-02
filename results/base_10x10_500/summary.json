@@ -1,0 +1,3959 @@
+{
+  "accuracy_matrix": [
+    [
+      0.786,
+      0.776,
+      0.77,
+      0.74,
+      0.74,
+      0.78,
+      0.778,
+      0.748,
+      0.75,
+      0.75
+    ],
+    [
+      0.756,
+      0.756,
+      0.734,
+      0.728,
+      0.704,
+      0.754,
+      0.766,
+      0.712,
+      0.712,
+      0.736
+    ],
+    [
+      0.762,
+      0.774,
+      0.732,
+      0.726,
+      0.724,
+      0.752,
+      0.796,
+      0.756,
+      0.746,
+      0.678
+    ],
+    [
+      0.776,
+      0.75,
+      0.77,
+      0.716,
+      0.73,
+      0.76,
+      0.752,
+      0.72,
+      0.756,
+      0.738
+    ],
+    [
+      0.81,
+      0.778,
+      0.77,
+      0.744,
+      0.746,
+      0.746,
+      0.754,
+      0.726,
+      0.75,
+      0.77
+    ],
+    [
+      0.738,
+      0.76,
+      0.73,
+      0.698,
+      0.686,
+      0.742,
+      0.758,
+      0.726,
+      0.718,
+      0.67
+    ],
+    [
+      0.708,
+      0.7,
+      0.732,
+      0.676,
+      0.688,
+      0.724,
+      0.72,
+      0.67,
+      0.69,
+      0.71
+    ],
+    [
+      0.754,
+      0.754,
+      0.738,
+      0.728,
+      0.696,
+      0.746,
+      0.774,
+      0.74,
+      0.744,
+      0.706
+    ],
+    [
+      0.778,
+      0.766,
+      0.728,
+      0.748,
+      0.714,
+      0.774,
+      0.79,
+      0.744,
+      0.762,
+      0.732
+    ],
+    [
+      0.766,
+      0.782,
+      0.766,
+      0.754,
+      0.75,
+      0.76,
+      0.788,
+      0.758,
+      0.76,
+      0.712
+    ]
+  ],
+  "std_ddof": 0,
+  "order_std_by_set": [
+    0.016933989488599564,
+    0.020658170296519503,
+    0.030594770795023127,
+    0.019270703152713464,
+    0.022271955459725597,
+    0.02839788724535682,
+    0.019625493624365206,
+    0.021908902300206663,
+    0.023182752209347384,
+    0.019448393249829166
+  ],
+  "selection_std_by_permutation": [
+    0.02630665315086663,
+    0.022464193731358374,
+    0.018160396471443033,
+    0.02275873458696682,
+    0.022564574004399023,
+    0.015243359209832996,
+    0.021592591322025265,
+    0.024770950728625653,
+    0.02268391500601254,
+    0.029576341896860734
+  ],
+  "order_sensitivity": 0.02222930178216865,
+  "selection_sensitivity": 0.022612171010839108,
+  "selection_over_order": 1.0172236281833007,
+  "ratio_status": "defined",
+  "mean_accuracy": 0.7424,
+  "configurations": [
+    {
+      "set_id": 0,
+      "permutation_id": 0,
+      "canonical_demo_indices": [
+        98053,
+        1571,
+        36222,
+        112323,
+        89467,
+        88449,
+        40434,
+        113426
+      ],
+      "permutation": [
+        2,
+        7,
+        3,
+        5,
+        4,
+        1,
+        0,
+        6
+      ],
+      "ordered_demo_indices": [
+        36222,
+        113426,
+        112323,
+        88449,
+        89467,
+        1571,
+        98053,
+        40434
+      ],
+      "num_test": 500,
+      "num_correct": 393,
+      "accuracy": 0.786,
+      "parse_failures": 2
+    },
+    {
+      "set_id": 0,
+      "permutation_id": 1,
+      "canonical_demo_indices": [
+        98053,
+        1571,
+        36222,
+        112323,
+        89467,
+        88449,
+        40434,
+        113426
+      ],
+      "permutation": [
+        5,
+        1,
+        7,
+        3,
+        2,
+        6,
+        0,
+        4
+      ],
+      "ordered_demo_indices": [
+        88449,
+        1571,
+        113426,
+        112323,
+        36222,
+        40434,
+        98053,
+        89467
+      ],
+      "num_test": 500,
+      "num_correct": 388,
+      "accuracy": 0.776,
+      "parse_failures": 4
+    },
+    {
+      "set_id": 0,
+      "permutation_id": 2,
+      "canonical_demo_indices": [
+        98053,
+        1571,
+        36222,
+        112323,
+        89467,
+        88449,
+        40434,
+        113426
+      ],
+      "permutation": [
+        2,
+        1,
+        5,
+        6,
+        4,
+        0,
+        3,
+        7
+      ],
+      "ordered_demo_indices": [
+        36222,
+        1571,
+        88449,
+        40434,
+        89467,
+        98053,
+        112323,
+        113426
+      ],
+      "num_test": 500,
+      "num_correct": 385,
+      "accuracy": 0.77,
+      "parse_failures": 2
+    },
+    {
+      "set_id": 0,
+      "permutation_id": 3,
+      "canonical_demo_indices": [
+        98053,
+        1571,
+        36222,
+        112323,
+        89467,
+        88449,
+        40434,
+        113426
+      ],
+      "permutation": [
+        4,
+        3,
+        5,
+        2,
+        6,
+        7,
+        1,
+        0
+      ],
+      "ordered_demo_indices": [
+        89467,
+        112323,
+        88449,
+        36222,
+        40434,
+        113426,
+        1571,
+        98053
+      ],
+      "num_test": 500,
+      "num_correct": 370,
+      "accuracy": 0.74,
+      "parse_failures": 3
+    },
+    {
+      "set_id": 0,
+      "permutation_id": 4,
+      "canonical_demo_indices": [
+        98053,
+        1571,
+        36222,
+        112323,
+        89467,
+        88449,
+        40434,
+        113426
+      ],
+      "permutation": [
+        4,
+        5,
+        3,
+        0,
+        2,
+        6,
+        1,
+        7
+      ],
+      "ordered_demo_indices": [
+        89467,
+        88449,
+        112323,
+        98053,
+        36222,
+        40434,
+        1571,
+        113426
+      ],
+      "num_test": 500,
+      "num_correct": 370,
+      "accuracy": 0.74,
+      "parse_failures": 5
+    },
+    {
+      "set_id": 0,
+      "permutation_id": 5,
+      "canonical_demo_indices": [
+        98053,
+        1571,
+        36222,
+        112323,
+        89467,
+        88449,
+        40434,
+        113426
+      ],
+      "permutation": [
+        3,
+        2,
+        4,
+        5,
+        6,
+        7,
+        0,
+        1
+      ],
+      "ordered_demo_indices": [
+        112323,
+        36222,
+        89467,
+        88449,
+        40434,
+        113426,
+        98053,
+        1571
+      ],
+      "num_test": 500,
+      "num_correct": 390,
+      "accuracy": 0.78,
+      "parse_failures": 2
+    },
+    {
+      "set_id": 0,
+      "permutation_id": 6,
+      "canonical_demo_indices": [
+        98053,
+        1571,
+        36222,
+        112323,
+        89467,
+        88449,
+        40434,
+        113426
+      ],
+      "permutation": [
+        0,
+        1,
+        5,
+        4,
+        7,
+        6,
+        3,
+        2
+      ],
+      "ordered_demo_indices": [
+        98053,
+        1571,
+        88449,
+        89467,
+        113426,
+        40434,
+        112323,
+        36222
+      ],
+      "num_test": 500,
+      "num_correct": 389,
+      "accuracy": 0.778,
+      "parse_failures": 5
+    },
+    {
+      "set_id": 0,
+      "permutation_id": 7,
+      "canonical_demo_indices": [
+        98053,
+        1571,
+        36222,
+        112323,
+        89467,
+        88449,
+        40434,
+        113426
+      ],
+      "permutation": [
+        5,
+        0,
+        7,
+        3,
+        1,
+        6,
+        4,
+        2
+      ],
+      "ordered_demo_indices": [
+        88449,
+        98053,
+        113426,
+        112323,
+        1571,
+        40434,
+        89467,
+        36222
+      ],
+      "num_test": 500,
+      "num_correct": 374,
+      "accuracy": 0.748,
+      "parse_failures": 6
+    },
+    {
+      "set_id": 0,
+      "permutation_id": 8,
+      "canonical_demo_indices": [
+        98053,
+        1571,
+        36222,
+        112323,
+        89467,
+        88449,
+        40434,
+        113426
+      ],
+      "permutation": [
+        1,
+        7,
+        6,
+        3,
+        0,
+        4,
+        2,
+        5
+      ],
+      "ordered_demo_indices": [
+        1571,
+        113426,
+        40434,
+        112323,
+        98053,
+        89467,
+        36222,
+        88449
+      ],
+      "num_test": 500,
+      "num_correct": 375,
+      "accuracy": 0.75,
+      "parse_failures": 3
+    },
+    {
+      "set_id": 0,
+      "permutation_id": 9,
+      "canonical_demo_indices": [
+        98053,
+        1571,
+        36222,
+        112323,
+        89467,
+        88449,
+        40434,
+        113426
+      ],
+      "permutation": [
+        4,
+        3,
+        1,
+        7,
+        5,
+        0,
+        2,
+        6
+      ],
+      "ordered_demo_indices": [
+        89467,
+        112323,
+        1571,
+        113426,
+        88449,
+        98053,
+        36222,
+        40434
+      ],
+      "num_test": 500,
+      "num_correct": 375,
+      "accuracy": 0.75,
+      "parse_failures": 3
+    },
+    {
+      "set_id": 1,
+      "permutation_id": 0,
+      "canonical_demo_indices": [
+        31254,
+        74585,
+        68525,
+        106220,
+        63061,
+        22287,
+        29067,
+        74161
+      ],
+      "permutation": [
+        2,
+        7,
+        3,
+        5,
+        4,
+        1,
+        0,
+        6
+      ],
+      "ordered_demo_indices": [
+        68525,
+        74161,
+        106220,
+        22287,
+        63061,
+        74585,
+        31254,
+        29067
+      ],
+      "num_test": 500,
+      "num_correct": 378,
+      "accuracy": 0.756,
+      "parse_failures": 6
+    },
+    {
+      "set_id": 1,
+      "permutation_id": 1,
+      "canonical_demo_indices": [
+        31254,
+        74585,
+        68525,
+        106220,
+        63061,
+        22287,
+        29067,
+        74161
+      ],
+      "permutation": [
+        5,
+        1,
+        7,
+        3,
+        2,
+        6,
+        0,
+        4
+      ],
+      "ordered_demo_indices": [
+        22287,
+        74585,
+        74161,
+        106220,
+        68525,
+        29067,
+        31254,
+        63061
+      ],
+      "num_test": 500,
+      "num_correct": 378,
+      "accuracy": 0.756,
+      "parse_failures": 5
+    },
+    {
+      "set_id": 1,
+      "permutation_id": 2,
+      "canonical_demo_indices": [
+        31254,
+        74585,
+        68525,
+        106220,
+        63061,
+        22287,
+        29067,
+        74161
+      ],
+      "permutation": [
+        2,
+        1,
+        5,
+        6,
+        4,
+        0,
+        3,
+        7
+      ],
+      "ordered_demo_indices": [
+        68525,
+        74585,
+        22287,
+        29067,
+        63061,
+        31254,
+        106220,
+        74161
+      ],
+      "num_test": 500,
+      "num_correct": 367,
+      "accuracy": 0.734,
+      "parse_failures": 4
+    },
+    {
+      "set_id": 1,
+      "permutation_id": 3,
+      "canonical_demo_indices": [
+        31254,
+        74585,
+        68525,
+        106220,
+        63061,
+        22287,
+        29067,
+        74161
+      ],
+      "permutation": [
+        4,
+        3,
+        5,
+        2,
+        6,
+        7,
+        1,
+        0
+      ],
+      "ordered_demo_indices": [
+        63061,
+        106220,
+        22287,
+        68525,
+        29067,
+        74161,
+        74585,
+        31254
+      ],
+      "num_test": 500,
+      "num_correct": 364,
+      "accuracy": 0.728,
+      "parse_failures": 7
+    },
+    {
+      "set_id": 1,
+      "permutation_id": 4,
+      "canonical_demo_indices": [
+        31254,
+        74585,
+        68525,
+        106220,
+        63061,
+        22287,
+        29067,
+        74161
+      ],
+      "permutation": [
+        4,
+        5,
+        3,
+        0,
+        2,
+        6,
+        1,
+        7
+      ],
+      "ordered_demo_indices": [
+        63061,
+        22287,
+        106220,
+        31254,
+        68525,
+        29067,
+        74585,
+        74161
+      ],
+      "num_test": 500,
+      "num_correct": 352,
+      "accuracy": 0.704,
+      "parse_failures": 5
+    },
+    {
+      "set_id": 1,
+      "permutation_id": 5,
+      "canonical_demo_indices": [
+        31254,
+        74585,
+        68525,
+        106220,
+        63061,
+        22287,
+        29067,
+        74161
+      ],
+      "permutation": [
+        3,
+        2,
+        4,
+        5,
+        6,
+        7,
+        0,
+        1
+      ],
+      "ordered_demo_indices": [
+        106220,
+        68525,
+        63061,
+        22287,
+        29067,
+        74161,
+        31254,
+        74585
+      ],
+      "num_test": 500,
+      "num_correct": 377,
+      "accuracy": 0.754,
+      "parse_failures": 6
+    },
+    {
+      "set_id": 1,
+      "permutation_id": 6,
+      "canonical_demo_indices": [
+        31254,
+        74585,
+        68525,
+        106220,
+        63061,
+        22287,
+        29067,
+        74161
+      ],
+      "permutation": [
+        0,
+        1,
+        5,
+        4,
+        7,
+        6,
+        3,
+        2
+      ],
+      "ordered_demo_indices": [
+        31254,
+        74585,
+        22287,
+        63061,
+        74161,
+        29067,
+        106220,
+        68525
+      ],
+      "num_test": 500,
+      "num_correct": 383,
+      "accuracy": 0.766,
+      "parse_failures": 6
+    },
+    {
+      "set_id": 1,
+      "permutation_id": 7,
+      "canonical_demo_indices": [
+        31254,
+        74585,
+        68525,
+        106220,
+        63061,
+        22287,
+        29067,
+        74161
+      ],
+      "permutation": [
+        5,
+        0,
+        7,
+        3,
+        1,
+        6,
+        4,
+        2
+      ],
+      "ordered_demo_indices": [
+        22287,
+        31254,
+        74161,
+        106220,
+        74585,
+        29067,
+        63061,
+        68525
+      ],
+      "num_test": 500,
+      "num_correct": 356,
+      "accuracy": 0.712,
+      "parse_failures": 2
+    },
+    {
+      "set_id": 1,
+      "permutation_id": 8,
+      "canonical_demo_indices": [
+        31254,
+        74585,
+        68525,
+        106220,
+        63061,
+        22287,
+        29067,
+        74161
+      ],
+      "permutation": [
+        1,
+        7,
+        6,
+        3,
+        0,
+        4,
+        2,
+        5
+      ],
+      "ordered_demo_indices": [
+        74585,
+        74161,
+        29067,
+        106220,
+        31254,
+        63061,
+        68525,
+        22287
+      ],
+      "num_test": 500,
+      "num_correct": 356,
+      "accuracy": 0.712,
+      "parse_failures": 3
+    },
+    {
+      "set_id": 1,
+      "permutation_id": 9,
+      "canonical_demo_indices": [
+        31254,
+        74585,
+        68525,
+        106220,
+        63061,
+        22287,
+        29067,
+        74161
+      ],
+      "permutation": [
+        4,
+        3,
+        1,
+        7,
+        5,
+        0,
+        2,
+        6
+      ],
+      "ordered_demo_indices": [
+        63061,
+        106220,
+        74585,
+        74161,
+        22287,
+        31254,
+        68525,
+        29067
+      ],
+      "num_test": 500,
+      "num_correct": 368,
+      "accuracy": 0.736,
+      "parse_failures": 2
+    },
+    {
+      "set_id": 2,
+      "permutation_id": 0,
+      "canonical_demo_indices": [
+        109600,
+        48186,
+        16660,
+        114939,
+        59053,
+        21413,
+        13379,
+        105269
+      ],
+      "permutation": [
+        2,
+        7,
+        3,
+        5,
+        4,
+        1,
+        0,
+        6
+      ],
+      "ordered_demo_indices": [
+        16660,
+        105269,
+        114939,
+        21413,
+        59053,
+        48186,
+        109600,
+        13379
+      ],
+      "num_test": 500,
+      "num_correct": 381,
+      "accuracy": 0.762,
+      "parse_failures": 5
+    },
+    {
+      "set_id": 2,
+      "permutation_id": 1,
+      "canonical_demo_indices": [
+        109600,
+        48186,
+        16660,
+        114939,
+        59053,
+        21413,
+        13379,
+        105269
+      ],
+      "permutation": [
+        5,
+        1,
+        7,
+        3,
+        2,
+        6,
+        0,
+        4
+      ],
+      "ordered_demo_indices": [
+        21413,
+        48186,
+        105269,
+        114939,
+        16660,
+        13379,
+        109600,
+        59053
+      ],
+      "num_test": 500,
+      "num_correct": 387,
+      "accuracy": 0.774,
+      "parse_failures": 5
+    },
+    {
+      "set_id": 2,
+      "permutation_id": 2,
+      "canonical_demo_indices": [
+        109600,
+        48186,
+        16660,
+        114939,
+        59053,
+        21413,
+        13379,
+        105269
+      ],
+      "permutation": [
+        2,
+        1,
+        5,
+        6,
+        4,
+        0,
+        3,
+        7
+      ],
+      "ordered_demo_indices": [
+        16660,
+        48186,
+        21413,
+        13379,
+        59053,
+        109600,
+        114939,
+        105269
+      ],
+      "num_test": 500,
+      "num_correct": 366,
+      "accuracy": 0.732,
+      "parse_failures": 6
+    },
+    {
+      "set_id": 2,
+      "permutation_id": 3,
+      "canonical_demo_indices": [
+        109600,
+        48186,
+        16660,
+        114939,
+        59053,
+        21413,
+        13379,
+        105269
+      ],
+      "permutation": [
+        4,
+        3,
+        5,
+        2,
+        6,
+        7,
+        1,
+        0
+      ],
+      "ordered_demo_indices": [
+        59053,
+        114939,
+        21413,
+        16660,
+        13379,
+        105269,
+        48186,
+        109600
+      ],
+      "num_test": 500,
+      "num_correct": 363,
+      "accuracy": 0.726,
+      "parse_failures": 8
+    },
+    {
+      "set_id": 2,
+      "permutation_id": 4,
+      "canonical_demo_indices": [
+        109600,
+        48186,
+        16660,
+        114939,
+        59053,
+        21413,
+        13379,
+        105269
+      ],
+      "permutation": [
+        4,
+        5,
+        3,
+        0,
+        2,
+        6,
+        1,
+        7
+      ],
+      "ordered_demo_indices": [
+        59053,
+        21413,
+        114939,
+        109600,
+        16660,
+        13379,
+        48186,
+        105269
+      ],
+      "num_test": 500,
+      "num_correct": 362,
+      "accuracy": 0.724,
+      "parse_failures": 10
+    },
+    {
+      "set_id": 2,
+      "permutation_id": 5,
+      "canonical_demo_indices": [
+        109600,
+        48186,
+        16660,
+        114939,
+        59053,
+        21413,
+        13379,
+        105269
+      ],
+      "permutation": [
+        3,
+        2,
+        4,
+        5,
+        6,
+        7,
+        0,
+        1
+      ],
+      "ordered_demo_indices": [
+        114939,
+        16660,
+        59053,
+        21413,
+        13379,
+        105269,
+        109600,
+        48186
+      ],
+      "num_test": 500,
+      "num_correct": 376,
+      "accuracy": 0.752,
+      "parse_failures": 8
+    },
+    {
+      "set_id": 2,
+      "permutation_id": 6,
+      "canonical_demo_indices": [
+        109600,
+        48186,
+        16660,
+        114939,
+        59053,
+        21413,
+        13379,
+        105269
+      ],
+      "permutation": [
+        0,
+        1,
+        5,
+        4,
+        7,
+        6,
+        3,
+        2
+      ],
+      "ordered_demo_indices": [
+        109600,
+        48186,
+        21413,
+        59053,
+        105269,
+        13379,
+        114939,
+        16660
+      ],
+      "num_test": 500,
+      "num_correct": 398,
+      "accuracy": 0.796,
+      "parse_failures": 3
+    },
+    {
+      "set_id": 2,
+      "permutation_id": 7,
+      "canonical_demo_indices": [
+        109600,
+        48186,
+        16660,
+        114939,
+        59053,
+        21413,
+        13379,
+        105269
+      ],
+      "permutation": [
+        5,
+        0,
+        7,
+        3,
+        1,
+        6,
+        4,
+        2
+      ],
+      "ordered_demo_indices": [
+        21413,
+        109600,
+        105269,
+        114939,
+        48186,
+        13379,
+        59053,
+        16660
+      ],
+      "num_test": 500,
+      "num_correct": 378,
+      "accuracy": 0.756,
+      "parse_failures": 4
+    },
+    {
+      "set_id": 2,
+      "permutation_id": 8,
+      "canonical_demo_indices": [
+        109600,
+        48186,
+        16660,
+        114939,
+        59053,
+        21413,
+        13379,
+        105269
+      ],
+      "permutation": [
+        1,
+        7,
+        6,
+        3,
+        0,
+        4,
+        2,
+        5
+      ],
+      "ordered_demo_indices": [
+        48186,
+        105269,
+        13379,
+        114939,
+        109600,
+        59053,
+        16660,
+        21413
+      ],
+      "num_test": 500,
+      "num_correct": 373,
+      "accuracy": 0.746,
+      "parse_failures": 5
+    },
+    {
+      "set_id": 2,
+      "permutation_id": 9,
+      "canonical_demo_indices": [
+        109600,
+        48186,
+        16660,
+        114939,
+        59053,
+        21413,
+        13379,
+        105269
+      ],
+      "permutation": [
+        4,
+        3,
+        1,
+        7,
+        5,
+        0,
+        2,
+        6
+      ],
+      "ordered_demo_indices": [
+        59053,
+        114939,
+        48186,
+        105269,
+        21413,
+        109600,
+        16660,
+        13379
+      ],
+      "num_test": 500,
+      "num_correct": 339,
+      "accuracy": 0.678,
+      "parse_failures": 7
+    },
+    {
+      "set_id": 3,
+      "permutation_id": 0,
+      "canonical_demo_indices": [
+        118585,
+        24141,
+        54591,
+        10340,
+        29027,
+        53945,
+        28573,
+        104763
+      ],
+      "permutation": [
+        2,
+        7,
+        3,
+        5,
+        4,
+        1,
+        0,
+        6
+      ],
+      "ordered_demo_indices": [
+        54591,
+        104763,
+        10340,
+        53945,
+        29027,
+        24141,
+        118585,
+        28573
+      ],
+      "num_test": 500,
+      "num_correct": 388,
+      "accuracy": 0.776,
+      "parse_failures": 5
+    },
+    {
+      "set_id": 3,
+      "permutation_id": 1,
+      "canonical_demo_indices": [
+        118585,
+        24141,
+        54591,
+        10340,
+        29027,
+        53945,
+        28573,
+        104763
+      ],
+      "permutation": [
+        5,
+        1,
+        7,
+        3,
+        2,
+        6,
+        0,
+        4
+      ],
+      "ordered_demo_indices": [
+        53945,
+        24141,
+        104763,
+        10340,
+        54591,
+        28573,
+        118585,
+        29027
+      ],
+      "num_test": 500,
+      "num_correct": 375,
+      "accuracy": 0.75,
+      "parse_failures": 8
+    },
+    {
+      "set_id": 3,
+      "permutation_id": 2,
+      "canonical_demo_indices": [
+        118585,
+        24141,
+        54591,
+        10340,
+        29027,
+        53945,
+        28573,
+        104763
+      ],
+      "permutation": [
+        2,
+        1,
+        5,
+        6,
+        4,
+        0,
+        3,
+        7
+      ],
+      "ordered_demo_indices": [
+        54591,
+        24141,
+        53945,
+        28573,
+        29027,
+        118585,
+        10340,
+        104763
+      ],
+      "num_test": 500,
+      "num_correct": 385,
+      "accuracy": 0.77,
+      "parse_failures": 4
+    },
+    {
+      "set_id": 3,
+      "permutation_id": 3,
+      "canonical_demo_indices": [
+        118585,
+        24141,
+        54591,
+        10340,
+        29027,
+        53945,
+        28573,
+        104763
+      ],
+      "permutation": [
+        4,
+        3,
+        5,
+        2,
+        6,
+        7,
+        1,
+        0
+      ],
+      "ordered_demo_indices": [
+        29027,
+        10340,
+        53945,
+        54591,
+        28573,
+        104763,
+        24141,
+        118585
+      ],
+      "num_test": 500,
+      "num_correct": 358,
+      "accuracy": 0.716,
+      "parse_failures": 12
+    },
+    {
+      "set_id": 3,
+      "permutation_id": 4,
+      "canonical_demo_indices": [
+        118585,
+        24141,
+        54591,
+        10340,
+        29027,
+        53945,
+        28573,
+        104763
+      ],
+      "permutation": [
+        4,
+        5,
+        3,
+        0,
+        2,
+        6,
+        1,
+        7
+      ],
+      "ordered_demo_indices": [
+        29027,
+        53945,
+        10340,
+        118585,
+        54591,
+        28573,
+        24141,
+        104763
+      ],
+      "num_test": 500,
+      "num_correct": 365,
+      "accuracy": 0.73,
+      "parse_failures": 9
+    },
+    {
+      "set_id": 3,
+      "permutation_id": 5,
+      "canonical_demo_indices": [
+        118585,
+        24141,
+        54591,
+        10340,
+        29027,
+        53945,
+        28573,
+        104763
+      ],
+      "permutation": [
+        3,
+        2,
+        4,
+        5,
+        6,
+        7,
+        0,
+        1
+      ],
+      "ordered_demo_indices": [
+        10340,
+        54591,
+        29027,
+        53945,
+        28573,
+        104763,
+        118585,
+        24141
+      ],
+      "num_test": 500,
+      "num_correct": 380,
+      "accuracy": 0.76,
+      "parse_failures": 10
+    },
+    {
+      "set_id": 3,
+      "permutation_id": 6,
+      "canonical_demo_indices": [
+        118585,
+        24141,
+        54591,
+        10340,
+        29027,
+        53945,
+        28573,
+        104763
+      ],
+      "permutation": [
+        0,
+        1,
+        5,
+        4,
+        7,
+        6,
+        3,
+        2
+      ],
+      "ordered_demo_indices": [
+        118585,
+        24141,
+        53945,
+        29027,
+        104763,
+        28573,
+        10340,
+        54591
+      ],
+      "num_test": 500,
+      "num_correct": 376,
+      "accuracy": 0.752,
+      "parse_failures": 11
+    },
+    {
+      "set_id": 3,
+      "permutation_id": 7,
+      "canonical_demo_indices": [
+        118585,
+        24141,
+        54591,
+        10340,
+        29027,
+        53945,
+        28573,
+        104763
+      ],
+      "permutation": [
+        5,
+        0,
+        7,
+        3,
+        1,
+        6,
+        4,
+        2
+      ],
+      "ordered_demo_indices": [
+        53945,
+        118585,
+        104763,
+        10340,
+        24141,
+        28573,
+        29027,
+        54591
+      ],
+      "num_test": 500,
+      "num_correct": 360,
+      "accuracy": 0.72,
+      "parse_failures": 3
+    },
+    {
+      "set_id": 3,
+      "permutation_id": 8,
+      "canonical_demo_indices": [
+        118585,
+        24141,
+        54591,
+        10340,
+        29027,
+        53945,
+        28573,
+        104763
+      ],
+      "permutation": [
+        1,
+        7,
+        6,
+        3,
+        0,
+        4,
+        2,
+        5
+      ],
+      "ordered_demo_indices": [
+        24141,
+        104763,
+        28573,
+        10340,
+        118585,
+        29027,
+        54591,
+        53945
+      ],
+      "num_test": 500,
+      "num_correct": 378,
+      "accuracy": 0.756,
+      "parse_failures": 4
+    },
+    {
+      "set_id": 3,
+      "permutation_id": 9,
+      "canonical_demo_indices": [
+        118585,
+        24141,
+        54591,
+        10340,
+        29027,
+        53945,
+        28573,
+        104763
+      ],
+      "permutation": [
+        4,
+        3,
+        1,
+        7,
+        5,
+        0,
+        2,
+        6
+      ],
+      "ordered_demo_indices": [
+        29027,
+        10340,
+        24141,
+        104763,
+        53945,
+        118585,
+        54591,
+        28573
+      ],
+      "num_test": 500,
+      "num_correct": 369,
+      "accuracy": 0.738,
+      "parse_failures": 6
+    },
+    {
+      "set_id": 4,
+      "permutation_id": 0,
+      "canonical_demo_indices": [
+        100687,
+        27741,
+        3522,
+        109971,
+        52147,
+        90632,
+        113170,
+        102525
+      ],
+      "permutation": [
+        2,
+        7,
+        3,
+        5,
+        4,
+        1,
+        0,
+        6
+      ],
+      "ordered_demo_indices": [
+        3522,
+        102525,
+        109971,
+        90632,
+        52147,
+        27741,
+        100687,
+        113170
+      ],
+      "num_test": 500,
+      "num_correct": 405,
+      "accuracy": 0.81,
+      "parse_failures": 1
+    },
+    {
+      "set_id": 4,
+      "permutation_id": 1,
+      "canonical_demo_indices": [
+        100687,
+        27741,
+        3522,
+        109971,
+        52147,
+        90632,
+        113170,
+        102525
+      ],
+      "permutation": [
+        5,
+        1,
+        7,
+        3,
+        2,
+        6,
+        0,
+        4
+      ],
+      "ordered_demo_indices": [
+        90632,
+        27741,
+        102525,
+        109971,
+        3522,
+        113170,
+        100687,
+        52147
+      ],
+      "num_test": 500,
+      "num_correct": 389,
+      "accuracy": 0.778,
+      "parse_failures": 4
+    },
+    {
+      "set_id": 4,
+      "permutation_id": 2,
+      "canonical_demo_indices": [
+        100687,
+        27741,
+        3522,
+        109971,
+        52147,
+        90632,
+        113170,
+        102525
+      ],
+      "permutation": [
+        2,
+        1,
+        5,
+        6,
+        4,
+        0,
+        3,
+        7
+      ],
+      "ordered_demo_indices": [
+        3522,
+        27741,
+        90632,
+        113170,
+        52147,
+        100687,
+        109971,
+        102525
+      ],
+      "num_test": 500,
+      "num_correct": 385,
+      "accuracy": 0.77,
+      "parse_failures": 1
+    },
+    {
+      "set_id": 4,
+      "permutation_id": 3,
+      "canonical_demo_indices": [
+        100687,
+        27741,
+        3522,
+        109971,
+        52147,
+        90632,
+        113170,
+        102525
+      ],
+      "permutation": [
+        4,
+        3,
+        5,
+        2,
+        6,
+        7,
+        1,
+        0
+      ],
+      "ordered_demo_indices": [
+        52147,
+        109971,
+        90632,
+        3522,
+        113170,
+        102525,
+        27741,
+        100687
+      ],
+      "num_test": 500,
+      "num_correct": 372,
+      "accuracy": 0.744,
+      "parse_failures": 6
+    },
+    {
+      "set_id": 4,
+      "permutation_id": 4,
+      "canonical_demo_indices": [
+        100687,
+        27741,
+        3522,
+        109971,
+        52147,
+        90632,
+        113170,
+        102525
+      ],
+      "permutation": [
+        4,
+        5,
+        3,
+        0,
+        2,
+        6,
+        1,
+        7
+      ],
+      "ordered_demo_indices": [
+        52147,
+        90632,
+        109971,
+        100687,
+        3522,
+        113170,
+        27741,
+        102525
+      ],
+      "num_test": 500,
+      "num_correct": 373,
+      "accuracy": 0.746,
+      "parse_failures": 4
+    },
+    {
+      "set_id": 4,
+      "permutation_id": 5,
+      "canonical_demo_indices": [
+        100687,
+        27741,
+        3522,
+        109971,
+        52147,
+        90632,
+        113170,
+        102525
+      ],
+      "permutation": [
+        3,
+        2,
+        4,
+        5,
+        6,
+        7,
+        0,
+        1
+      ],
+      "ordered_demo_indices": [
+        109971,
+        3522,
+        52147,
+        90632,
+        113170,
+        102525,
+        100687,
+        27741
+      ],
+      "num_test": 500,
+      "num_correct": 373,
+      "accuracy": 0.746,
+      "parse_failures": 6
+    },
+    {
+      "set_id": 4,
+      "permutation_id": 6,
+      "canonical_demo_indices": [
+        100687,
+        27741,
+        3522,
+        109971,
+        52147,
+        90632,
+        113170,
+        102525
+      ],
+      "permutation": [
+        0,
+        1,
+        5,
+        4,
+        7,
+        6,
+        3,
+        2
+      ],
+      "ordered_demo_indices": [
+        100687,
+        27741,
+        90632,
+        52147,
+        102525,
+        113170,
+        109971,
+        3522
+      ],
+      "num_test": 500,
+      "num_correct": 377,
+      "accuracy": 0.754,
+      "parse_failures": 7
+    },
+    {
+      "set_id": 4,
+      "permutation_id": 7,
+      "canonical_demo_indices": [
+        100687,
+        27741,
+        3522,
+        109971,
+        52147,
+        90632,
+        113170,
+        102525
+      ],
+      "permutation": [
+        5,
+        0,
+        7,
+        3,
+        1,
+        6,
+        4,
+        2
+      ],
+      "ordered_demo_indices": [
+        90632,
+        100687,
+        102525,
+        109971,
+        27741,
+        113170,
+        52147,
+        3522
+      ],
+      "num_test": 500,
+      "num_correct": 363,
+      "accuracy": 0.726,
+      "parse_failures": 2
+    },
+    {
+      "set_id": 4,
+      "permutation_id": 8,
+      "canonical_demo_indices": [
+        100687,
+        27741,
+        3522,
+        109971,
+        52147,
+        90632,
+        113170,
+        102525
+      ],
+      "permutation": [
+        1,
+        7,
+        6,
+        3,
+        0,
+        4,
+        2,
+        5
+      ],
+      "ordered_demo_indices": [
+        27741,
+        102525,
+        113170,
+        109971,
+        100687,
+        52147,
+        3522,
+        90632
+      ],
+      "num_test": 500,
+      "num_correct": 375,
+      "accuracy": 0.75,
+      "parse_failures": 3
+    },
+    {
+      "set_id": 4,
+      "permutation_id": 9,
+      "canonical_demo_indices": [
+        100687,
+        27741,
+        3522,
+        109971,
+        52147,
+        90632,
+        113170,
+        102525
+      ],
+      "permutation": [
+        4,
+        3,
+        1,
+        7,
+        5,
+        0,
+        2,
+        6
+      ],
+      "ordered_demo_indices": [
+        52147,
+        109971,
+        27741,
+        102525,
+        90632,
+        100687,
+        3522,
+        113170
+      ],
+      "num_test": 500,
+      "num_correct": 385,
+      "accuracy": 0.77,
+      "parse_failures": 2
+    },
+    {
+      "set_id": 5,
+      "permutation_id": 0,
+      "canonical_demo_indices": [
+        28541,
+        15098,
+        29964,
+        47422,
+        96708,
+        111236,
+        96109,
+        38138
+      ],
+      "permutation": [
+        2,
+        7,
+        3,
+        5,
+        4,
+        1,
+        0,
+        6
+      ],
+      "ordered_demo_indices": [
+        29964,
+        38138,
+        47422,
+        111236,
+        96708,
+        15098,
+        28541,
+        96109
+      ],
+      "num_test": 500,
+      "num_correct": 369,
+      "accuracy": 0.738,
+      "parse_failures": 4
+    },
+    {
+      "set_id": 5,
+      "permutation_id": 1,
+      "canonical_demo_indices": [
+        28541,
+        15098,
+        29964,
+        47422,
+        96708,
+        111236,
+        96109,
+        38138
+      ],
+      "permutation": [
+        5,
+        1,
+        7,
+        3,
+        2,
+        6,
+        0,
+        4
+      ],
+      "ordered_demo_indices": [
+        111236,
+        15098,
+        38138,
+        47422,
+        29964,
+        96109,
+        28541,
+        96708
+      ],
+      "num_test": 500,
+      "num_correct": 380,
+      "accuracy": 0.76,
+      "parse_failures": 3
+    },
+    {
+      "set_id": 5,
+      "permutation_id": 2,
+      "canonical_demo_indices": [
+        28541,
+        15098,
+        29964,
+        47422,
+        96708,
+        111236,
+        96109,
+        38138
+      ],
+      "permutation": [
+        2,
+        1,
+        5,
+        6,
+        4,
+        0,
+        3,
+        7
+      ],
+      "ordered_demo_indices": [
+        29964,
+        15098,
+        111236,
+        96109,
+        96708,
+        28541,
+        47422,
+        38138
+      ],
+      "num_test": 500,
+      "num_correct": 365,
+      "accuracy": 0.73,
+      "parse_failures": 2
+    },
+    {
+      "set_id": 5,
+      "permutation_id": 3,
+      "canonical_demo_indices": [
+        28541,
+        15098,
+        29964,
+        47422,
+        96708,
+        111236,
+        96109,
+        38138
+      ],
+      "permutation": [
+        4,
+        3,
+        5,
+        2,
+        6,
+        7,
+        1,
+        0
+      ],
+      "ordered_demo_indices": [
+        96708,
+        47422,
+        111236,
+        29964,
+        96109,
+        38138,
+        15098,
+        28541
+      ],
+      "num_test": 500,
+      "num_correct": 349,
+      "accuracy": 0.698,
+      "parse_failures": 9
+    },
+    {
+      "set_id": 5,
+      "permutation_id": 4,
+      "canonical_demo_indices": [
+        28541,
+        15098,
+        29964,
+        47422,
+        96708,
+        111236,
+        96109,
+        38138
+      ],
+      "permutation": [
+        4,
+        5,
+        3,
+        0,
+        2,
+        6,
+        1,
+        7
+      ],
+      "ordered_demo_indices": [
+        96708,
+        111236,
+        47422,
+        28541,
+        29964,
+        96109,
+        15098,
+        38138
+      ],
+      "num_test": 500,
+      "num_correct": 343,
+      "accuracy": 0.686,
+      "parse_failures": 8
+    },
+    {
+      "set_id": 5,
+      "permutation_id": 5,
+      "canonical_demo_indices": [
+        28541,
+        15098,
+        29964,
+        47422,
+        96708,
+        111236,
+        96109,
+        38138
+      ],
+      "permutation": [
+        3,
+        2,
+        4,
+        5,
+        6,
+        7,
+        0,
+        1
+      ],
+      "ordered_demo_indices": [
+        47422,
+        29964,
+        96708,
+        111236,
+        96109,
+        38138,
+        28541,
+        15098
+      ],
+      "num_test": 500,
+      "num_correct": 371,
+      "accuracy": 0.742,
+      "parse_failures": 8
+    },
+    {
+      "set_id": 5,
+      "permutation_id": 6,
+      "canonical_demo_indices": [
+        28541,
+        15098,
+        29964,
+        47422,
+        96708,
+        111236,
+        96109,
+        38138
+      ],
+      "permutation": [
+        0,
+        1,
+        5,
+        4,
+        7,
+        6,
+        3,
+        2
+      ],
+      "ordered_demo_indices": [
+        28541,
+        15098,
+        111236,
+        96708,
+        38138,
+        96109,
+        47422,
+        29964
+      ],
+      "num_test": 500,
+      "num_correct": 379,
+      "accuracy": 0.758,
+      "parse_failures": 3
+    },
+    {
+      "set_id": 5,
+      "permutation_id": 7,
+      "canonical_demo_indices": [
+        28541,
+        15098,
+        29964,
+        47422,
+        96708,
+        111236,
+        96109,
+        38138
+      ],
+      "permutation": [
+        5,
+        0,
+        7,
+        3,
+        1,
+        6,
+        4,
+        2
+      ],
+      "ordered_demo_indices": [
+        111236,
+        28541,
+        38138,
+        47422,
+        15098,
+        96109,
+        96708,
+        29964
+      ],
+      "num_test": 500,
+      "num_correct": 363,
+      "accuracy": 0.726,
+      "parse_failures": 3
+    },
+    {
+      "set_id": 5,
+      "permutation_id": 8,
+      "canonical_demo_indices": [
+        28541,
+        15098,
+        29964,
+        47422,
+        96708,
+        111236,
+        96109,
+        38138
+      ],
+      "permutation": [
+        1,
+        7,
+        6,
+        3,
+        0,
+        4,
+        2,
+        5
+      ],
+      "ordered_demo_indices": [
+        15098,
+        38138,
+        96109,
+        47422,
+        28541,
+        96708,
+        29964,
+        111236
+      ],
+      "num_test": 500,
+      "num_correct": 359,
+      "accuracy": 0.718,
+      "parse_failures": 3
+    },
+    {
+      "set_id": 5,
+      "permutation_id": 9,
+      "canonical_demo_indices": [
+        28541,
+        15098,
+        29964,
+        47422,
+        96708,
+        111236,
+        96109,
+        38138
+      ],
+      "permutation": [
+        4,
+        3,
+        1,
+        7,
+        5,
+        0,
+        2,
+        6
+      ],
+      "ordered_demo_indices": [
+        96708,
+        47422,
+        15098,
+        38138,
+        111236,
+        28541,
+        29964,
+        96109
+      ],
+      "num_test": 500,
+      "num_correct": 335,
+      "accuracy": 0.67,
+      "parse_failures": 4
+    },
+    {
+      "set_id": 6,
+      "permutation_id": 0,
+      "canonical_demo_indices": [
+        61103,
+        107581,
+        60161,
+        108770,
+        89935,
+        39042,
+        95796,
+        60685
+      ],
+      "permutation": [
+        2,
+        7,
+        3,
+        5,
+        4,
+        1,
+        0,
+        6
+      ],
+      "ordered_demo_indices": [
+        60161,
+        60685,
+        108770,
+        39042,
+        89935,
+        107581,
+        61103,
+        95796
+      ],
+      "num_test": 500,
+      "num_correct": 354,
+      "accuracy": 0.708,
+      "parse_failures": 5
+    },
+    {
+      "set_id": 6,
+      "permutation_id": 1,
+      "canonical_demo_indices": [
+        61103,
+        107581,
+        60161,
+        108770,
+        89935,
+        39042,
+        95796,
+        60685
+      ],
+      "permutation": [
+        5,
+        1,
+        7,
+        3,
+        2,
+        6,
+        0,
+        4
+      ],
+      "ordered_demo_indices": [
+        39042,
+        107581,
+        60685,
+        108770,
+        60161,
+        95796,
+        61103,
+        89935
+      ],
+      "num_test": 500,
+      "num_correct": 350,
+      "accuracy": 0.7,
+      "parse_failures": 7
+    },
+    {
+      "set_id": 6,
+      "permutation_id": 2,
+      "canonical_demo_indices": [
+        61103,
+        107581,
+        60161,
+        108770,
+        89935,
+        39042,
+        95796,
+        60685
+      ],
+      "permutation": [
+        2,
+        1,
+        5,
+        6,
+        4,
+        0,
+        3,
+        7
+      ],
+      "ordered_demo_indices": [
+        60161,
+        107581,
+        39042,
+        95796,
+        89935,
+        61103,
+        108770,
+        60685
+      ],
+      "num_test": 500,
+      "num_correct": 366,
+      "accuracy": 0.732,
+      "parse_failures": 4
+    },
+    {
+      "set_id": 6,
+      "permutation_id": 3,
+      "canonical_demo_indices": [
+        61103,
+        107581,
+        60161,
+        108770,
+        89935,
+        39042,
+        95796,
+        60685
+      ],
+      "permutation": [
+        4,
+        3,
+        5,
+        2,
+        6,
+        7,
+        1,
+        0
+      ],
+      "ordered_demo_indices": [
+        89935,
+        108770,
+        39042,
+        60161,
+        95796,
+        60685,
+        107581,
+        61103
+      ],
+      "num_test": 500,
+      "num_correct": 338,
+      "accuracy": 0.676,
+      "parse_failures": 8
+    },
+    {
+      "set_id": 6,
+      "permutation_id": 4,
+      "canonical_demo_indices": [
+        61103,
+        107581,
+        60161,
+        108770,
+        89935,
+        39042,
+        95796,
+        60685
+      ],
+      "permutation": [
+        4,
+        5,
+        3,
+        0,
+        2,
+        6,
+        1,
+        7
+      ],
+      "ordered_demo_indices": [
+        89935,
+        39042,
+        108770,
+        61103,
+        60161,
+        95796,
+        107581,
+        60685
+      ],
+      "num_test": 500,
+      "num_correct": 344,
+      "accuracy": 0.688,
+      "parse_failures": 6
+    },
+    {
+      "set_id": 6,
+      "permutation_id": 5,
+      "canonical_demo_indices": [
+        61103,
+        107581,
+        60161,
+        108770,
+        89935,
+        39042,
+        95796,
+        60685
+      ],
+      "permutation": [
+        3,
+        2,
+        4,
+        5,
+        6,
+        7,
+        0,
+        1
+      ],
+      "ordered_demo_indices": [
+        108770,
+        60161,
+        89935,
+        39042,
+        95796,
+        60685,
+        61103,
+        107581
+      ],
+      "num_test": 500,
+      "num_correct": 362,
+      "accuracy": 0.724,
+      "parse_failures": 4
+    },
+    {
+      "set_id": 6,
+      "permutation_id": 6,
+      "canonical_demo_indices": [
+        61103,
+        107581,
+        60161,
+        108770,
+        89935,
+        39042,
+        95796,
+        60685
+      ],
+      "permutation": [
+        0,
+        1,
+        5,
+        4,
+        7,
+        6,
+        3,
+        2
+      ],
+      "ordered_demo_indices": [
+        61103,
+        107581,
+        39042,
+        89935,
+        60685,
+        95796,
+        108770,
+        60161
+      ],
+      "num_test": 500,
+      "num_correct": 360,
+      "accuracy": 0.72,
+      "parse_failures": 7
+    },
+    {
+      "set_id": 6,
+      "permutation_id": 7,
+      "canonical_demo_indices": [
+        61103,
+        107581,
+        60161,
+        108770,
+        89935,
+        39042,
+        95796,
+        60685
+      ],
+      "permutation": [
+        5,
+        0,
+        7,
+        3,
+        1,
+        6,
+        4,
+        2
+      ],
+      "ordered_demo_indices": [
+        39042,
+        61103,
+        60685,
+        108770,
+        107581,
+        95796,
+        89935,
+        60161
+      ],
+      "num_test": 500,
+      "num_correct": 335,
+      "accuracy": 0.67,
+      "parse_failures": 4
+    },
+    {
+      "set_id": 6,
+      "permutation_id": 8,
+      "canonical_demo_indices": [
+        61103,
+        107581,
+        60161,
+        108770,
+        89935,
+        39042,
+        95796,
+        60685
+      ],
+      "permutation": [
+        1,
+        7,
+        6,
+        3,
+        0,
+        4,
+        2,
+        5
+      ],
+      "ordered_demo_indices": [
+        107581,
+        60685,
+        95796,
+        108770,
+        61103,
+        89935,
+        60161,
+        39042
+      ],
+      "num_test": 500,
+      "num_correct": 345,
+      "accuracy": 0.69,
+      "parse_failures": 5
+    },
+    {
+      "set_id": 6,
+      "permutation_id": 9,
+      "canonical_demo_indices": [
+        61103,
+        107581,
+        60161,
+        108770,
+        89935,
+        39042,
+        95796,
+        60685
+      ],
+      "permutation": [
+        4,
+        3,
+        1,
+        7,
+        5,
+        0,
+        2,
+        6
+      ],
+      "ordered_demo_indices": [
+        89935,
+        108770,
+        107581,
+        60685,
+        39042,
+        61103,
+        60161,
+        95796
+      ],
+      "num_test": 500,
+      "num_correct": 355,
+      "accuracy": 0.71,
+      "parse_failures": 5
+    },
+    {
+      "set_id": 7,
+      "permutation_id": 0,
+      "canonical_demo_indices": [
+        91992,
+        62156,
+        105690,
+        80888,
+        42327,
+        40238,
+        44535,
+        46031
+      ],
+      "permutation": [
+        2,
+        7,
+        3,
+        5,
+        4,
+        1,
+        0,
+        6
+      ],
+      "ordered_demo_indices": [
+        105690,
+        46031,
+        80888,
+        40238,
+        42327,
+        62156,
+        91992,
+        44535
+      ],
+      "num_test": 500,
+      "num_correct": 377,
+      "accuracy": 0.754,
+      "parse_failures": 4
+    },
+    {
+      "set_id": 7,
+      "permutation_id": 1,
+      "canonical_demo_indices": [
+        91992,
+        62156,
+        105690,
+        80888,
+        42327,
+        40238,
+        44535,
+        46031
+      ],
+      "permutation": [
+        5,
+        1,
+        7,
+        3,
+        2,
+        6,
+        0,
+        4
+      ],
+      "ordered_demo_indices": [
+        40238,
+        62156,
+        46031,
+        80888,
+        105690,
+        44535,
+        91992,
+        42327
+      ],
+      "num_test": 500,
+      "num_correct": 377,
+      "accuracy": 0.754,
+      "parse_failures": 1
+    },
+    {
+      "set_id": 7,
+      "permutation_id": 2,
+      "canonical_demo_indices": [
+        91992,
+        62156,
+        105690,
+        80888,
+        42327,
+        40238,
+        44535,
+        46031
+      ],
+      "permutation": [
+        2,
+        1,
+        5,
+        6,
+        4,
+        0,
+        3,
+        7
+      ],
+      "ordered_demo_indices": [
+        105690,
+        62156,
+        40238,
+        44535,
+        42327,
+        91992,
+        80888,
+        46031
+      ],
+      "num_test": 500,
+      "num_correct": 369,
+      "accuracy": 0.738,
+      "parse_failures": 2
+    },
+    {
+      "set_id": 7,
+      "permutation_id": 3,
+      "canonical_demo_indices": [
+        91992,
+        62156,
+        105690,
+        80888,
+        42327,
+        40238,
+        44535,
+        46031
+      ],
+      "permutation": [
+        4,
+        3,
+        5,
+        2,
+        6,
+        7,
+        1,
+        0
+      ],
+      "ordered_demo_indices": [
+        42327,
+        80888,
+        40238,
+        105690,
+        44535,
+        46031,
+        62156,
+        91992
+      ],
+      "num_test": 500,
+      "num_correct": 364,
+      "accuracy": 0.728,
+      "parse_failures": 8
+    },
+    {
+      "set_id": 7,
+      "permutation_id": 4,
+      "canonical_demo_indices": [
+        91992,
+        62156,
+        105690,
+        80888,
+        42327,
+        40238,
+        44535,
+        46031
+      ],
+      "permutation": [
+        4,
+        5,
+        3,
+        0,
+        2,
+        6,
+        1,
+        7
+      ],
+      "ordered_demo_indices": [
+        42327,
+        40238,
+        80888,
+        91992,
+        105690,
+        44535,
+        62156,
+        46031
+      ],
+      "num_test": 500,
+      "num_correct": 348,
+      "accuracy": 0.696,
+      "parse_failures": 7
+    },
+    {
+      "set_id": 7,
+      "permutation_id": 5,
+      "canonical_demo_indices": [
+        91992,
+        62156,
+        105690,
+        80888,
+        42327,
+        40238,
+        44535,
+        46031
+      ],
+      "permutation": [
+        3,
+        2,
+        4,
+        5,
+        6,
+        7,
+        0,
+        1
+      ],
+      "ordered_demo_indices": [
+        80888,
+        105690,
+        42327,
+        40238,
+        44535,
+        46031,
+        91992,
+        62156
+      ],
+      "num_test": 500,
+      "num_correct": 373,
+      "accuracy": 0.746,
+      "parse_failures": 7
+    },
+    {
+      "set_id": 7,
+      "permutation_id": 6,
+      "canonical_demo_indices": [
+        91992,
+        62156,
+        105690,
+        80888,
+        42327,
+        40238,
+        44535,
+        46031
+      ],
+      "permutation": [
+        0,
+        1,
+        5,
+        4,
+        7,
+        6,
+        3,
+        2
+      ],
+      "ordered_demo_indices": [
+        91992,
+        62156,
+        40238,
+        42327,
+        46031,
+        44535,
+        80888,
+        105690
+      ],
+      "num_test": 500,
+      "num_correct": 387,
+      "accuracy": 0.774,
+      "parse_failures": 2
+    },
+    {
+      "set_id": 7,
+      "permutation_id": 7,
+      "canonical_demo_indices": [
+        91992,
+        62156,
+        105690,
+        80888,
+        42327,
+        40238,
+        44535,
+        46031
+      ],
+      "permutation": [
+        5,
+        0,
+        7,
+        3,
+        1,
+        6,
+        4,
+        2
+      ],
+      "ordered_demo_indices": [
+        40238,
+        91992,
+        46031,
+        80888,
+        62156,
+        44535,
+        42327,
+        105690
+      ],
+      "num_test": 500,
+      "num_correct": 370,
+      "accuracy": 0.74,
+      "parse_failures": 1
+    },
+    {
+      "set_id": 7,
+      "permutation_id": 8,
+      "canonical_demo_indices": [
+        91992,
+        62156,
+        105690,
+        80888,
+        42327,
+        40238,
+        44535,
+        46031
+      ],
+      "permutation": [
+        1,
+        7,
+        6,
+        3,
+        0,
+        4,
+        2,
+        5
+      ],
+      "ordered_demo_indices": [
+        62156,
+        46031,
+        44535,
+        80888,
+        91992,
+        42327,
+        105690,
+        40238
+      ],
+      "num_test": 500,
+      "num_correct": 372,
+      "accuracy": 0.744,
+      "parse_failures": 5
+    },
+    {
+      "set_id": 7,
+      "permutation_id": 9,
+      "canonical_demo_indices": [
+        91992,
+        62156,
+        105690,
+        80888,
+        42327,
+        40238,
+        44535,
+        46031
+      ],
+      "permutation": [
+        4,
+        3,
+        1,
+        7,
+        5,
+        0,
+        2,
+        6
+      ],
+      "ordered_demo_indices": [
+        42327,
+        80888,
+        62156,
+        46031,
+        40238,
+        91992,
+        105690,
+        44535
+      ],
+      "num_test": 500,
+      "num_correct": 353,
+      "accuracy": 0.706,
+      "parse_failures": 6
+    },
+    {
+      "set_id": 8,
+      "permutation_id": 0,
+      "canonical_demo_indices": [
+        66145,
+        119878,
+        71928,
+        1460,
+        58050,
+        113282,
+        27754,
+        119984
+      ],
+      "permutation": [
+        2,
+        7,
+        3,
+        5,
+        4,
+        1,
+        0,
+        6
+      ],
+      "ordered_demo_indices": [
+        71928,
+        119984,
+        1460,
+        113282,
+        58050,
+        119878,
+        66145,
+        27754
+      ],
+      "num_test": 500,
+      "num_correct": 389,
+      "accuracy": 0.778,
+      "parse_failures": 3
+    },
+    {
+      "set_id": 8,
+      "permutation_id": 1,
+      "canonical_demo_indices": [
+        66145,
+        119878,
+        71928,
+        1460,
+        58050,
+        113282,
+        27754,
+        119984
+      ],
+      "permutation": [
+        5,
+        1,
+        7,
+        3,
+        2,
+        6,
+        0,
+        4
+      ],
+      "ordered_demo_indices": [
+        113282,
+        119878,
+        119984,
+        1460,
+        71928,
+        27754,
+        66145,
+        58050
+      ],
+      "num_test": 500,
+      "num_correct": 383,
+      "accuracy": 0.766,
+      "parse_failures": 6
+    },
+    {
+      "set_id": 8,
+      "permutation_id": 2,
+      "canonical_demo_indices": [
+        66145,
+        119878,
+        71928,
+        1460,
+        58050,
+        113282,
+        27754,
+        119984
+      ],
+      "permutation": [
+        2,
+        1,
+        5,
+        6,
+        4,
+        0,
+        3,
+        7
+      ],
+      "ordered_demo_indices": [
+        71928,
+        119878,
+        113282,
+        27754,
+        58050,
+        66145,
+        1460,
+        119984
+      ],
+      "num_test": 500,
+      "num_correct": 364,
+      "accuracy": 0.728,
+      "parse_failures": 1
+    },
+    {
+      "set_id": 8,
+      "permutation_id": 3,
+      "canonical_demo_indices": [
+        66145,
+        119878,
+        71928,
+        1460,
+        58050,
+        113282,
+        27754,
+        119984
+      ],
+      "permutation": [
+        4,
+        3,
+        5,
+        2,
+        6,
+        7,
+        1,
+        0
+      ],
+      "ordered_demo_indices": [
+        58050,
+        1460,
+        113282,
+        71928,
+        27754,
+        119984,
+        119878,
+        66145
+      ],
+      "num_test": 500,
+      "num_correct": 374,
+      "accuracy": 0.748,
+      "parse_failures": 12
+    },
+    {
+      "set_id": 8,
+      "permutation_id": 4,
+      "canonical_demo_indices": [
+        66145,
+        119878,
+        71928,
+        1460,
+        58050,
+        113282,
+        27754,
+        119984
+      ],
+      "permutation": [
+        4,
+        5,
+        3,
+        0,
+        2,
+        6,
+        1,
+        7
+      ],
+      "ordered_demo_indices": [
+        58050,
+        113282,
+        1460,
+        66145,
+        71928,
+        27754,
+        119878,
+        119984
+      ],
+      "num_test": 500,
+      "num_correct": 357,
+      "accuracy": 0.714,
+      "parse_failures": 8
+    },
+    {
+      "set_id": 8,
+      "permutation_id": 5,
+      "canonical_demo_indices": [
+        66145,
+        119878,
+        71928,
+        1460,
+        58050,
+        113282,
+        27754,
+        119984
+      ],
+      "permutation": [
+        3,
+        2,
+        4,
+        5,
+        6,
+        7,
+        0,
+        1
+      ],
+      "ordered_demo_indices": [
+        1460,
+        71928,
+        58050,
+        113282,
+        27754,
+        119984,
+        66145,
+        119878
+      ],
+      "num_test": 500,
+      "num_correct": 387,
+      "accuracy": 0.774,
+      "parse_failures": 8
+    },
+    {
+      "set_id": 8,
+      "permutation_id": 6,
+      "canonical_demo_indices": [
+        66145,
+        119878,
+        71928,
+        1460,
+        58050,
+        113282,
+        27754,
+        119984
+      ],
+      "permutation": [
+        0,
+        1,
+        5,
+        4,
+        7,
+        6,
+        3,
+        2
+      ],
+      "ordered_demo_indices": [
+        66145,
+        119878,
+        113282,
+        58050,
+        119984,
+        27754,
+        1460,
+        71928
+      ],
+      "num_test": 500,
+      "num_correct": 395,
+      "accuracy": 0.79,
+      "parse_failures": 6
+    },
+    {
+      "set_id": 8,
+      "permutation_id": 7,
+      "canonical_demo_indices": [
+        66145,
+        119878,
+        71928,
+        1460,
+        58050,
+        113282,
+        27754,
+        119984
+      ],
+      "permutation": [
+        5,
+        0,
+        7,
+        3,
+        1,
+        6,
+        4,
+        2
+      ],
+      "ordered_demo_indices": [
+        113282,
+        66145,
+        119984,
+        1460,
+        119878,
+        27754,
+        58050,
+        71928
+      ],
+      "num_test": 500,
+      "num_correct": 372,
+      "accuracy": 0.744,
+      "parse_failures": 6
+    },
+    {
+      "set_id": 8,
+      "permutation_id": 8,
+      "canonical_demo_indices": [
+        66145,
+        119878,
+        71928,
+        1460,
+        58050,
+        113282,
+        27754,
+        119984
+      ],
+      "permutation": [
+        1,
+        7,
+        6,
+        3,
+        0,
+        4,
+        2,
+        5
+      ],
+      "ordered_demo_indices": [
+        119878,
+        119984,
+        27754,
+        1460,
+        66145,
+        58050,
+        71928,
+        113282
+      ],
+      "num_test": 500,
+      "num_correct": 381,
+      "accuracy": 0.762,
+      "parse_failures": 5
+    },
+    {
+      "set_id": 8,
+      "permutation_id": 9,
+      "canonical_demo_indices": [
+        66145,
+        119878,
+        71928,
+        1460,
+        58050,
+        113282,
+        27754,
+        119984
+      ],
+      "permutation": [
+        4,
+        3,
+        1,
+        7,
+        5,
+        0,
+        2,
+        6
+      ],
+      "ordered_demo_indices": [
+        58050,
+        1460,
+        119878,
+        119984,
+        113282,
+        66145,
+        71928,
+        27754
+      ],
+      "num_test": 500,
+      "num_correct": 366,
+      "accuracy": 0.732,
+      "parse_failures": 7
+    },
+    {
+      "set_id": 9,
+      "permutation_id": 0,
+      "canonical_demo_indices": [
+        104842,
+        118593,
+        19667,
+        68784,
+        39941,
+        32730,
+        32074,
+        111992
+      ],
+      "permutation": [
+        2,
+        7,
+        3,
+        5,
+        4,
+        1,
+        0,
+        6
+      ],
+      "ordered_demo_indices": [
+        19667,
+        111992,
+        68784,
+        32730,
+        39941,
+        118593,
+        104842,
+        32074
+      ],
+      "num_test": 500,
+      "num_correct": 383,
+      "accuracy": 0.766,
+      "parse_failures": 4
+    },
+    {
+      "set_id": 9,
+      "permutation_id": 1,
+      "canonical_demo_indices": [
+        104842,
+        118593,
+        19667,
+        68784,
+        39941,
+        32730,
+        32074,
+        111992
+      ],
+      "permutation": [
+        5,
+        1,
+        7,
+        3,
+        2,
+        6,
+        0,
+        4
+      ],
+      "ordered_demo_indices": [
+        32730,
+        118593,
+        111992,
+        68784,
+        19667,
+        32074,
+        104842,
+        39941
+      ],
+      "num_test": 500,
+      "num_correct": 391,
+      "accuracy": 0.782,
+      "parse_failures": 1
+    },
+    {
+      "set_id": 9,
+      "permutation_id": 2,
+      "canonical_demo_indices": [
+        104842,
+        118593,
+        19667,
+        68784,
+        39941,
+        32730,
+        32074,
+        111992
+      ],
+      "permutation": [
+        2,
+        1,
+        5,
+        6,
+        4,
+        0,
+        3,
+        7
+      ],
+      "ordered_demo_indices": [
+        19667,
+        118593,
+        32730,
+        32074,
+        39941,
+        104842,
+        68784,
+        111992
+      ],
+      "num_test": 500,
+      "num_correct": 383,
+      "accuracy": 0.766,
+      "parse_failures": 1
+    },
+    {
+      "set_id": 9,
+      "permutation_id": 3,
+      "canonical_demo_indices": [
+        104842,
+        118593,
+        19667,
+        68784,
+        39941,
+        32730,
+        32074,
+        111992
+      ],
+      "permutation": [
+        4,
+        3,
+        5,
+        2,
+        6,
+        7,
+        1,
+        0
+      ],
+      "ordered_demo_indices": [
+        39941,
+        68784,
+        32730,
+        19667,
+        32074,
+        111992,
+        118593,
+        104842
+      ],
+      "num_test": 500,
+      "num_correct": 377,
+      "accuracy": 0.754,
+      "parse_failures": 6
+    },
+    {
+      "set_id": 9,
+      "permutation_id": 4,
+      "canonical_demo_indices": [
+        104842,
+        118593,
+        19667,
+        68784,
+        39941,
+        32730,
+        32074,
+        111992
+      ],
+      "permutation": [
+        4,
+        5,
+        3,
+        0,
+        2,
+        6,
+        1,
+        7
+      ],
+      "ordered_demo_indices": [
+        39941,
+        32730,
+        68784,
+        104842,
+        19667,
+        32074,
+        118593,
+        111992
+      ],
+      "num_test": 500,
+      "num_correct": 375,
+      "accuracy": 0.75,
+      "parse_failures": 4
+    },
+    {
+      "set_id": 9,
+      "permutation_id": 5,
+      "canonical_demo_indices": [
+        104842,
+        118593,
+        19667,
+        68784,
+        39941,
+        32730,
+        32074,
+        111992
+      ],
+      "permutation": [
+        3,
+        2,
+        4,
+        5,
+        6,
+        7,
+        0,
+        1
+      ],
+      "ordered_demo_indices": [
+        68784,
+        19667,
+        39941,
+        32730,
+        32074,
+        111992,
+        104842,
+        118593
+      ],
+      "num_test": 500,
+      "num_correct": 380,
+      "accuracy": 0.76,
+      "parse_failures": 11
+    },
+    {
+      "set_id": 9,
+      "permutation_id": 6,
+      "canonical_demo_indices": [
+        104842,
+        118593,
+        19667,
+        68784,
+        39941,
+        32730,
+        32074,
+        111992
+      ],
+      "permutation": [
+        0,
+        1,
+        5,
+        4,
+        7,
+        6,
+        3,
+        2
+      ],
+      "ordered_demo_indices": [
+        104842,
+        118593,
+        32730,
+        39941,
+        111992,
+        32074,
+        68784,
+        19667
+      ],
+      "num_test": 500,
+      "num_correct": 394,
+      "accuracy": 0.788,
+      "parse_failures": 5
+    },
+    {
+      "set_id": 9,
+      "permutation_id": 7,
+      "canonical_demo_indices": [
+        104842,
+        118593,
+        19667,
+        68784,
+        39941,
+        32730,
+        32074,
+        111992
+      ],
+      "permutation": [
+        5,
+        0,
+        7,
+        3,
+        1,
+        6,
+        4,
+        2
+      ],
+      "ordered_demo_indices": [
+        32730,
+        104842,
+        111992,
+        68784,
+        118593,
+        32074,
+        39941,
+        19667
+      ],
+      "num_test": 500,
+      "num_correct": 379,
+      "accuracy": 0.758,
+      "parse_failures": 1
+    },
+    {
+      "set_id": 9,
+      "permutation_id": 8,
+      "canonical_demo_indices": [
+        104842,
+        118593,
+        19667,
+        68784,
+        39941,
+        32730,
+        32074,
+        111992
+      ],
+      "permutation": [
+        1,
+        7,
+        6,
+        3,
+        0,
+        4,
+        2,
+        5
+      ],
+      "ordered_demo_indices": [
+        118593,
+        111992,
+        32074,
+        68784,
+        104842,
+        39941,
+        19667,
+        32730
+      ],
+      "num_test": 500,
+      "num_correct": 380,
+      "accuracy": 0.76,
+      "parse_failures": 4
+    },
+    {
+      "set_id": 9,
+      "permutation_id": 9,
+      "canonical_demo_indices": [
+        104842,
+        118593,
+        19667,
+        68784,
+        39941,
+        32730,
+        32074,
+        111992
+      ],
+      "permutation": [
+        4,
+        3,
+        1,
+        7,
+        5,
+        0,
+        2,
+        6
+      ],
+      "ordered_demo_indices": [
+        39941,
+        68784,
+        118593,
+        111992,
+        32730,
+        104842,
+        19667,
+        32074
+      ],
+      "num_test": 500,
+      "num_correct": 356,
+      "accuracy": 0.712,
+      "parse_failures": 6
+    }
+  ],
+  "num_predictions": 50000,
+  "parse_failures": 500,
+  "inference_seconds": 50677.2249073158
+}

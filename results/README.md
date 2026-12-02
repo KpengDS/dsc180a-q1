@@ -1,7 +1,8 @@
-# Checkpoint result artifacts
+# Committed result artifacts
 
-The checkpoint includes small, unchanged artifacts from the recorded runs:
-`pilot/` (Instruct), `base_smoke/`, `base_pilot/`, and `base_intermediate/`.
+This directory retains small, unchanged summary and metadata artifacts from all
+recorded runs: `pilot/` (Instruct), `base_smoke/`, `base_pilot/`,
+`base_intermediate/`, `base_200/`, and `base_10x10_500/` (final 10×10×500 study).
 
 | Included file | Purpose |
 | --- | --- |
@@ -12,18 +13,18 @@ The checkpoint includes small, unchanged artifacts from the recorded runs:
 | `environment.txt` | Installed package versions for the recorded run |
 | `comparison.json` (where present) | Compact descriptive comparison with the earlier pilot |
 
-Raw `predictions.jsonl` files are excluded, including the intermediate file
-(7,138,341 bytes). The original one-file smoke outputs also contain raw prompts
-and are excluded. Duplicated `source/` snapshots, detailed `verification.json`
-audit/hash inventories and the duplicated verifier script are local-only.
-Audit inventories may contain machine-specific paths. Nothing was deleted,
-rewritten, sanitized, or rescored to prepare this submission.
+Raw `predictions.jsonl` files are excluded from Git, including large prediction
+journals. The original one-file smoke outputs also contain raw prompts and are
+excluded. Duplicated `source/` snapshots, detailed `verification.json`
+audit/hash inventories, and the duplicated verifier script are local-only, as
+audit inventories may contain machine-specific paths. Nothing was deleted,
+rewritten, sanitized, or rescored.
 
-The proposed checkpoint source, configs and plans support reproduction; they are not a
+The committed source, configs, and plans support reproduction; they are not a
 substitute for the raw prediction records when independently auditing a historic
 run. Follow the root README to reproduce into fresh `results/reproduced_*`
 directories and audit those outputs. New run directories are ignored by default.
-Summaries in `report/` describe the already completed verification and limitations.
+Summaries in `report/` describe the completed verification and limitations.
 
 The `.gitignore` uses an explicit run-directory and filename allowlist so future
 raw/generated outputs are not accidentally proposed for a commit.
