@@ -295,6 +295,7 @@ secrets.*
 !/results/base_pilot/
 !/results/base_intermediate/
 !/results/base_200/
+!/results/base_10x10_500/
 /results/*/*
 !/results/*/plan.json
 !/results/*/manifest.json
@@ -302,3 +303,6 @@ secrets.*
 !/results/*/configurations.csv
 !/results/*/environment.txt
 !/results/*/comparison.json
+
+# Report build scratch space (final PDF and figures are retained)
+/tmp/

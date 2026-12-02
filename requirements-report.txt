@@ -1,0 +1,6 @@
+# Optional report-only environment; do not install into the recorded inference venv.
+matplotlib==3.11.2
+reportlab==5.1.0
+pypdf==7.1.0
+pymupdf==2.1
+Pillow==13.0.0

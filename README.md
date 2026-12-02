@@ -1,201 +1,197 @@
-# DSC 180A Q1: Order and Selection Sensitivity in In-Context Learning
+# Order and Selection Sensitivity in In-Context Learning
 
-Individual UC San Diego DSC 180A Q1 research project for the November 6 Code Checkpoint.
-I study how AG News classification accuracy changes when **the same eight
-training demonstrations are reordered** versus when **the demonstration set is
-replaced under a fixed positional ordering**. The project is based on
+Individual UC San Diego DSC 180A Quarter 1 research project based on
 [Order Matters: Rethinking Prompt Construction in In-Context Learning](https://arxiv.org/abs/2511.09700).
-Deliverables are reproducible Python code and a research report.
+I study how AG News classification accuracy varies when eight training
+demonstrations are reordered, compared with replacing the demonstration set
+under a shared positional permutation. No model training is performed.
 
-The main pipeline uses **Qwen2.5-1.5B Base** and
-[AG News (`fancyzhx/ag_news`)](https://huggingface.co/datasets/fancyzhx/ag_news).
-Completed work includes smoke tests, a 2×3×10 Base pilot, and a verified
-5×5×100 intermediate experiment. The full 50,000-prediction experiment has
-**not** been run. These are methodology-inspired adaptations, not exact replication.
+The completed **Qwen2.5-1.5B Base 10×10×500 experiment** contains 50,000 verified
+predictions. This is an explicitly documented adaptation, not exact numerical
+replication of the paper.
 
-## Repository layout
+- [Final research report](report/final_report.md) and [printable PDF](output/pdf/dsc180a_q1_final_report.pdf)
+- [Methodology](report/methodology.md), [frozen Base protocol](report/base_smoke_protocol.md), and [resume design](report/resume_support.md)
+
+## Results
+
+| Base experiment | Sets × permutations × articles | Mean accuracy | Order (pp) | Selection (pp) | Selection/order | Parse failures |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Pilot | 2×3×10 | 73.33% | 4.71405 | 0.00000 | 0.00000 | 0/60 |
+| Intermediate | 5×5×100 | 71.36% | 2.28182 | 1.50924 | 0.66142 | 28/2,500 |
+| Base 200 | 5×5×200 | 71.92% | 2.16867 | 1.61177 | 0.74321 | 9/5,000 |
+| Final | 10×10×500 | **74.24%** | **2.22293** | **2.26122** | **1.01722** | **500/50,000** |
+
+Final accuracy is 37,120/50,000. All 500 unique articles (125 per class) recur
+across 100 configurations. Order sensitivity is the mean row standard deviation
+of the accuracy matrix; selection sensitivity is the mean column standard
+deviation, both with population `ddof=0`. The ratio is selection/order, or null
+when order is zero. These are descriptive measures, not significance tests.
+
+The published Qwen2.5-1.5B/AG News row reports 0.911 and 0.729 percentage points
+for order and selection (Appendix Table 4); their calculated ratio is 0.80022.
+The adapted reproduction has similar order and selection magnitudes internally,
+but does not reproduce those absolute values. See the report for protocol differences.
+
+Saved-prediction inference took 50,677.225 seconds (14h 4m 37s). Elapsed wall time
+was 176,027.406 seconds (48h 53m 47s), including intentional pauses and five
+execution attempts. It is not a continuous-runtime benchmark. Smaller studies
+use different test samples, so their aggregate comparisons are not fully paired.
+
+## Repository structure
 
 ```text
-src/                  Dataset inspection, prompt/parser, model runtime,
-                      crossed experiment design, runner, offline verification
-tests/               Offline unit and mocked integration tests
-experiments/          Pinned JSON configurations
-report/               Methodology, frozen protocols, concise result reports
-results/              Selected plans, manifests, summaries, CSVs and environments
-requirements.txt      Pinned direct dependencies
+src/                    Dataset, prompt/parser, model runtime, design, runner, audit
+experiments/            Pinned JSON configurations (base_final.json is 10×10×500)
+tests/                  Offline unit and mocked integration tests
+scripts/                Resume compatibility launcher and report builders
+report/                 Final report, figures, aggregate analysis, historical notes
+output/pdf/             Printable final report
+results/                Small plans, manifests, CSVs, summaries and environments
+requirements.txt        Direct inference dependency pins
+requirements-report.txt Optional isolated report-build dependencies
 ```
 
-Raw predictions, duplicated run-time source snapshots, detailed local audit
-files, datasets, model weights, caches, virtual environments, and secrets are
-excluded from the checkpoint. They remain on the original machine. See
-[results/README.md](results/README.md) for the artifact inclusion policy.
+Large raw predictions, checksummed journals, runtime source snapshots, detailed
+local audits, model weights, datasets, caches, virtual environments, and secrets
+stay local and ignored. Existing results are preserved. Small result files are
+retained for inspection; a fresh clone cannot audit historical raw records unless
+those records are separately supplied or the run is reproduced.
 
 ## Setup
 
-Use Python **3.11–3.13**; the experiments were run with Python **3.13.1**.
-From the repository root:
+Use Python **3.11–3.13**; the recorded inference environment used **3.13.1**.
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
-```
-
-On Windows PowerShell, activate with `.venv\Scripts\Activate.ps1`.
-Requirements pin Datasets 3.6.0, PyTorch 2.7.1, Transformers 4.52.4, and
-Hugging Face Hub 0.33.4. They are direct pins, not a full transitive lock;
-per-run `environment.txt` files record the installed packages.
-
-Recorded Base snapshots:
-
-- Model: `Qwen/Qwen2.5-1.5B`, commit `8faed761d45a263340a0528343f099c05c9a4323`.
-- Dataset: `fancyzhx/ag_news`, commit `eb185aade064a813bc0b7f42de02595523103ca4`.
-
-The tested hardware was an M3 MacBook Air with 16 GB unified memory, using
-MPS/BF16 and batch size one. BF16 weights require roughly 3 GB plus runtime
-memory shared with macOS and other applications. BF16/MPS needs a compatible
-macOS/PyTorch installation. The runner supports `--device cpu` with FP32, but
-that changes precision, increases memory needs, and is slower. Identical results
-across devices and library versions are not guaranteed. First reproduction needs
-internet access to download the pinned public dataset/model into ignored
-`data/` and `models/` directories. Installing requirements does not download weights.
-
-## Run automated tests (no model inference or downloads)
-
-```bash
 python -m unittest discover -s tests -v
 ```
 
-The tests cover balanced/reproducible selections, shared positional
-permutations, prompts, strict parsing, completion boundaries, known sensitivity
-values, artifact writing with mocked predictions, paired-plan checks, and
-interruption/resume safety.
+Tests use mocked inference and do not download or run a model. Direct pins include
+PyTorch 2.7.1, Transformers 4.52.4, Datasets 3.6.0 and Hugging Face Hub 0.33.4.
+Per-run `environment.txt` files record transitive packages; `requirements.txt` is
+not a full environment lock.
 
-Inspect the dataset separately:
+Pinned identities:
+
+- Model: `Qwen/Qwen2.5-1.5B@8faed761d45a263340a0528343f099c05c9a4323`.
+- Dataset: `fancyzhx/ag_news@eb185aade064a813bc0b7f42de02595523103ca4`.
+
+The tested system was an M3 MacBook Air with 16 GB unified memory, MPS/BF16,
+batch size one. BF16 weights need roughly 3 GB plus runtime memory. First use
+downloads public weights and data into ignored `models/` and `data/` directories.
+CPU/FP32 is supported by the runner but changes the recorded numerical protocol;
+identical results across devices and software versions are not guaranteed.
+
+Dataset inspection only:
 
 ```bash
 python -m src.inspect_ag_news --revision eb185aade064a813bc0b7f42de02595523103ca4
 ```
 
-This downloads data when needed but does not load a model.
+## Reproduce experiments
 
-## Reproduce Base experiments
-
-Run from the repository root. These commands **perform inference**; choose a
-fresh output directory for each run. Existing directories are never overwritten.
-The `reproduced_*` names below avoid colliding with original local runs, whose
-small checkpoint metadata directories already exist in a clone.
-
-Five-article Base smoke test:
+These commands **run inference**. Choose a fresh output path; existing directories
+are not overwritten. Always pass the Base configuration explicitly.
 
 ```bash
-python -m src.base_smoke_test --output-dir results/reproduced_base_smoke
-```
-
-Base pilot: two sets × three shared permutations × ten common test articles.
-The paired-plan check requires the exact original Instruct pilot selections:
-
-```bash
+# Paired small Base pilot: 60 predictions
 python -m src.experiment --config experiments/base_pilot.json \
-  --paired-plan results/pilot/plan.json \
-  --output-dir results/reproduced_base_pilot --verbose
-```
+  --paired-plan results/pilot/plan.json --output-dir results/reproduced_base_pilot
 
-Base intermediate: five sets × five shared permutations × 100 common test articles:
-
-```bash
+# Intermediate: 2,500 predictions
 python -m src.experiment --config experiments/base_intermediate.json \
   --output-dir results/reproduced_base_intermediate
+
+# Base 200: 5,000 predictions
+python -m src.experiment --config experiments/base_200.json \
+  --output-dir results/reproduced_base_200
+
+# Final: 50,000 predictions; caffeinate is a macOS utility
+caffeinate -i python -m src.experiment --config experiments/base_final.json \
+  --output-dir results/reproduced_final
 ```
 
-All Base configurations use seed 180, eight demonstrations (two per class),
-canonical alphabetical label/text sorting, shared seeded positional permutations,
-a plain completion prompt ending in `Label:`, 1,000-character article truncation,
-greedy single-beam decoding, a 12-token cap, and frozen `base-completion-v1` parsing.
-The first generated newline or EOS closes the answer. Token-cap termination
-without a boundary fails parsing. Only case-insensitive exact canonical class
-names with surrounding whitespace are accepted; invalid outputs count as incorrect.
-No chat template is used for Base. The earlier Instruct pilot used a chat template
-and a different parser. Its artifacts remain separate and unchanged.
+All use seed 180, two training examples per class, canonical alphabetical
+label/text sorting, shared unique positional permutations, and common stratified
+test articles sampled without replacement. The plain Base prompt ends in `Label:`;
+articles are JSON-quoted and truncated to 1,000 characters. Greedy single-beam
+generation permits 12 new tokens. First newline/EOS closes the completion.
+Only exact canonical class names, ignoring case and surrounding whitespace,
+are accepted. Invalid outputs count as incorrect. No chat template is used.
 
-A full rerun writes raw predictions, exact prompts, plans, manifests, environment
-records, summaries, timing, and source snapshots to the fresh ignored directory.
-No full experiment is triggered automatically. Available options:
+### Interrupt and resume
+
+Send Ctrl+C to the Python experiment process and wait for its graceful exit.
+Repeat the same configuration and output path with this launcher:
 
 ```bash
-python -m src.experiment --help
+caffeinate -i python scripts/resume_json_metadata.py \
+  --config experiments/base_final.json --output-dir results/reproduced_final --resume
 ```
 
-## Verify reproduced outputs without inference
+The launcher only normalizes runtime metadata to its saved JSON representation
+(tuple labels become lists). It does not edit the original runner or remove
+validation checks. Resume validates configuration, plan, pipeline hashes,
+environment, runtime, completed records and checksums before appending, skips
+completed predictions, and rejects inconsistencies. Do not alter the environment
+or pipeline between attempts. Writer locks prevent concurrent writers. Predictions
+are fsynced incrementally and aggregate files are written atomically.
 
-After the reproduced Base run has completed and its dataset/tokenizer are cached:
+### Offline verification
+
+After a reproduced run completes, with the pinned dataset/tokenizer cached:
 
 ```bash
-python -m src.verify_base_results results/reproduced_base_pilot
-python -m src.verify_base_results results/reproduced_base_intermediate \
-  --baseline results/base_pilot
+python -m src.verify_base_results results/reproduced_final
 ```
 
-The offline verifier checks every raw completion, generated token sequence,
-reconstructed prompt, label, boundary, score, CSV accuracy, and JSON metric against
-the pinned cache. It checks the recorded MPS/BF16 protocol, so a CPU/FP32 run does
-not satisfy this specific audit. It refuses to replace an existing
-`verification.json`. The original raw records are intentionally omitted from the
-checkpoint; running this audit on original metadata-only directories in a fresh
-clone requires obtaining the local raw artifacts or reproducing the run first.
+This loads no model weights and performs no inference. It verifies all record
+keys, ground truth, reconstructed prompts/token counts, decoded outputs, strict
+parser decisions, correctness, timing, CSV results and independently calculated
+summary metrics. This audit expects the recorded MPS/BF16 Base protocol. It writes
+a new `verification.json` and refuses to overwrite an existing one. Original local
+verification passed for all 50,000 records and 100 configurations. The public
+[analysis aggregate](report/final_analysis.json) records the audit outcome and
+hashes of its source artifacts; it does not replace the full local audit.
 
-## Preliminary results
+## Build the report without inference
 
-| Run | Design (sets × permutations × articles) | Mean accuracy | Order sensitivity (pp) | Selection sensitivity (pp) | Selection/order | Parse failures |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Instruct pilot | 2×3×10 | 88.33% | 4.71405 | 5.00000 | 1.06066 | 2/60 |
-| Base pilot | 2×3×10 | 73.33% | 4.71405 | 0.00000 | 0.00000 | 0/60 |
-| Base intermediate | 5×5×100 | **71.36%** | **2.28182** | **1.50924** | **0.66142** | **28/2,500** |
+Keep report dependencies separate from the recorded inference environment:
 
-The intermediate run had 1,784 correct predictions, 39m 44s timed inference,
-and 51m 52s wall time. Parser failures were 25 `Science/Tech` and three `Health`
-outputs; the strict parser was not relaxed. All 2,500 records were verified
-locally before preparing this checkpoint.
+```bash
+python3 -m venv .venv-report
+.venv-report/bin/python -m pip install -r requirements-report.txt
+.venv-report/bin/python scripts/build_final_report.py
+```
 
-For configuration accuracy matrix `A`, order sensitivity is the mean row-wise
-standard deviation; selection sensitivity is the mean column-wise standard
-deviation. Both use `ddof=0`. The ratio is selection/order, or null if order is
-zero. Multiply sensitivities by 100 for percentage points.
-
-Read [methodology](report/methodology.md), the frozen
-[Base protocol](report/base_smoke_protocol.md), and the
-[intermediate protocol](report/base_intermediate_protocol.md). Detailed findings:
-[Instruct pilot](report/pilot_results.md),
-[Base pilot comparison](report/base_pilot_results.md),
-[Base intermediate results](report/base_intermediate_results.md).
+The builder reads `report/final_report.md` and the shipped verified aggregate
+`report/final_analysis.json`; it creates PNG/SVG figures and the PDF. It does not
+load datasets, tokenizers, or weights. Refreshing the aggregate with
+`python scripts/prepare_final_analysis.py` additionally requires the original
+local audit files. Historical result notes and the checkpoint report are preserved.
 
 ## Limitations
 
-This work does not establish a general superiority of order or selection effects.
-The intermediate study uses one seed, five sets/permutations, and 100 unique test
-articles repeated across configurations; 2,500 outcomes are not independent test
-examples. Its first two sets and first three permutations match the Base pilot,
-but only three test articles overlap, so their aggregate comparison is not fully
-paired. Base/Instruct comparisons also change prompt and parser protocols.
+One seed, one English dataset and one small Base model do not support general
+claims. Shared articles and crossed configurations create dependence; 50,000
+outcomes are not 50,000 independent examples. No statistical significance or
+equivalence is claimed. The strict parser remains unchanged despite invalid
+aliases such as `Science/Tech`.
 
-The paper uses 10×10×500 and describes oversampling for class balance; this project's
-intermediate sample uses stratified sampling without replacement (25 per class).
-Exact original prompts, parsing, seeds/indices, checkpoint versions, truncation,
-numerical settings, sorting details, and `ddof` are unconfirmed. Section 4
-ordering selection with a development set is outside this implementation.
-The project therefore remains an explicitly documented adaptation.
+The final design dimensions match Section 3, but the paper describes oversampling
+for balance whereas this project samples without replacement. Its exact prompt,
+parser, per-class demonstration allocation, seed/indices, truncation, checkpoint,
+numerical settings, sorting details and `ddof` are unconfirmed. Section 4 ordering
+optimization is outside scope. The Instruct pilot used different prompt/parser
+protocols and does not isolate a model-only effect.
 
-## Resume interrupted runs
+## AI Usage Statement
 
-New-format runs support `--resume`: repeat the original experiment command and
-output directory with that flag. Completed predictions are validated and reused,
-not regenerated. The runner rejects changed configurations, plans, pipeline code,
-environments, runtime metadata, duplicate records, and inconsistent outputs.
-Predictions are fsynced individually, aggregates are written atomically, and
-single-writer locks protect the output directory (macOS/Linux).
-
-See [safe resume support](report/resume_support.md) for the exact start/resume
-commands for 10×10×200, recovery rules, and testing details. Historical completed
-results are not migrated or modified. No larger experiment has been started by
-adding this feature.
+AI coding assistants (Claude Code, GitHub Copilot, and Gemini/Antigravity) were
+used to assist with boilerplate code structuring, unit test generation, debugging,
+and report formatting. All experimental design, execution, verification, and
+final analysis were reviewed and validated by Kangxin Peng.
