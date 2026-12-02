@@ -1,6 +1,6 @@
 # Order and Selection Sensitivity in Eight-Shot AG News Classification
 
-Individual research project | Author: Kangxin Peng | UC San Diego DSC 180A, Quarter 1
+Individual research project | Author: Kangxin Peng | Domain D25 | Mentor: Prof. Jingbo Shang | UC San Diego DSC 180A, Quarter 1
 
 ## Abstract
 

@@ -89,6 +89,7 @@ def build():
     styles['Heading2'].spaceBefore=7
     styles['Heading2'].spaceAfter=3
     styles['Heading2'].keepWithNext=True
+    subtitle_style = ParagraphStyle('Subtitle',parent=styles['BodyText'],fontSize=7.4,leading=10.5,spaceAfter=6)
     caption_style = ParagraphStyle('Caption',parent=styles['BodyText'],spaceBefore=4,spaceAfter=3,keepWithNext=True)
     bullet_style = ParagraphStyle('Bullet',parent=styles['BodyText'],leftIndent=14,firstLineIndent=-8,spaceAfter=4)
     numbered_style = ParagraphStyle('Numbered',parent=styles['BodyText'],leftIndent=14,firstLineIndent=-12,spaceAfter=4)
@@ -147,6 +148,8 @@ def build():
             scale=min(516/w,230/h)
             image.drawWidth=w*scale;image.drawHeight=h*scale
             story.extend([image,Spacer(1,6)]);i+=1;continue
+        if line.startswith('Individual research project |'):
+            story.append(Paragraph(inline(line),subtitle_style));i+=1;continue
         if line.startswith('**Table '):
             paragraph=[line];i+=1
             while i<len(lines) and lines[i].strip() and not lines[i].startswith(('#','|','```','<!--','![','- ')):
